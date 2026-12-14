@@ -1,5 +1,5 @@
 
-<h1 align="center"🙌> Hi
+<h1 align="center"> 🙌 Hi
  , I'm Satish Yadav</h1>
 <h3 align="center">💻 Third-Year Computer Science Student | Aspiring Full Stack Web Developer</h3>
 
