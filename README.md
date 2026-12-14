@@ -1,5 +1,5 @@
 
-<h1 align="center"🙌> Hi<img width="512" height="512" alt="image" src="https://github.com/user-attachments/assets/93e892c8-d1e7-4d42-9488-53c664821cee" />
+<h1 align="center"🙌> Hi
  , I'm Satish Yadav</h1>
 <h3 align="center">💻 Third-Year Computer Science Student | Aspiring Full Stack Web Developer</h3>
 
